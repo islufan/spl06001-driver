@@ -13,3 +13,6 @@ out/
 *.dep
 *.uvguix.*
 *.uvoptx
+
+# 构建日志
+*.log
