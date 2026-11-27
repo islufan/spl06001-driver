@@ -28,7 +28,7 @@ First public release. The public API is stable from this version on.
 - Altitude used the reciprocal form `44330 * ((P0/P)^0.190295 - 1)`, which overestimated by about 23 m at 90 kPa and 90 m at 80 kPa. It now uses the standard `44330 * (1 - (P/P0)^0.190295)`.
 - The default configuration was 16 Hz with 64x oversampling. One 64x conversion takes 104.4 ms, so a 62.5 ms period could never be met. The default is now 16 Hz with 16x (27.6 ms per channel).
 - Register `0x09` was named `INT_FIFO_CFG`; it is `CFG_REG`. `INT_STS` is `0x0A`.
-- `spl06001_set_mode()` accepted the reserved codes 3 and 4; both are rejected now.
+- `spl06001_set_mode()` accepted the meaningless code `0x04` (continuous mode with no channel selected); it is rejected now. `0x03` (single-shot pressure and temperature) is valid and is exposed as `SPL06001_MODE_SINGLE_BOTH`.
 
 ### Notes
 

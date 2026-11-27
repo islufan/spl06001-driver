@@ -179,9 +179,9 @@ spl06001_status_t spl06001_set_mode(spl06001_t *dev, uint8_t mode)
     if (dev == NULL) {
         return SPL06001_ERR_PARAM;
     }
-    /* 手册只定义 0~2（单次）与 5~7（连续），3 和 4 为保留值 */
-    if (mode > SPL06001_MODE_CONTINUOUS_BOTH ||
-        (mode > SPL06001_MODE_TEMPERATURE && mode < SPL06001_MODE_CONTINUOUS_PRESSURE)) {
+    /* MEAS_CFG[2:0] 拆开编码：bit2 连续、bit1 温度、bit0 压力。
+       0x04 表示"连续但不选通道"，无意义，其余编码均有效。 */
+    if (mode > SPL06001_MODE_CONTINUOUS_BOTH || mode == 0x04u) {
         return SPL06001_ERR_PARAM;
     }
     return spl06001_write_reg(dev, SPL06001_REG_MODE_CFG, mode);

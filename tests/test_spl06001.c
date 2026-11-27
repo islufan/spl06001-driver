@@ -166,8 +166,14 @@ static void test_configuration(void)
           "pressure result shift cleared below 16x");
     CHECK(spl06001_set_mode(&dev, SPL06001_MODE_IDLE) == SPL06001_OK,
           "set idle mode succeeds");
+    CHECK(spl06001_set_mode(&dev, SPL06001_MODE_SINGLE_BOTH) == SPL06001_OK,
+          "single-shot pressure and temperature mode accepted");
+    CHECK(regs[SPL06001_REG_MODE_CFG] == SPL06001_MODE_SINGLE_BOTH,
+          "single-shot both written to MEAS_CFG");
+    CHECK(spl06001_set_mode(&dev, 0x04u) == SPL06001_ERR_PARAM,
+          "continuous mode without a channel rejected");
     CHECK(spl06001_set_mode(&dev, 0x08u) == SPL06001_ERR_PARAM,
-          "reserved mode rejected");
+          "out-of-range mode rejected");
     CHECK(spl06001_set_rate(&dev, (spl06001_sensor_t)2,
                             SPL06001_RATE_1HZ, SPL06001_OVERSAMPLE_1) == SPL06001_ERR_PARAM,
           "invalid sensor rejected");

@@ -1,0 +1,37 @@
+[ 25%] Building C object CMakeFiles/spl06001.dir/src/spl06001.c.obj
+spl06001.c
+?敞鎰? 鍖呭惈鏂囦欢:  D:\github\spl06001-driver\src\spl06001.h
+?敞鎰? 鍖呭惈鏂囦欢:   D:\wenjian\Microsoft Visual Studio\2026\Community\VC\Tools\MSVC\14.50.35717\include\stdbool.h
+?敞鎰? 鍖呭惈鏂囦欢:   D:\wenjian\Microsoft Visual Studio\2026\Community\VC\Tools\MSVC\14.50.35717\include\stdint.h
+?敞鎰? 鍖呭惈鏂囦欢:    D:\wenjian\Microsoft Visual Studio\2026\Community\VC\Tools\MSVC\14.50.35717\include\vcruntime.h
+?敞鎰? 鍖呭惈鏂囦欢:     D:\wenjian\Microsoft Visual Studio\2026\Community\VC\Tools\MSVC\14.50.35717\include\sal.h
+?敞鎰? 鍖呭惈鏂囦欢:      D:\wenjian\Microsoft Visual Studio\2026\Community\VC\Tools\MSVC\14.50.35717\include\concurrencysal.h
+?敞鎰? 鍖呭惈鏂囦欢:  C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\math.h
+?敞鎰? 鍖呭惈鏂囦欢:   C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_math.h
+?敞鎰? 鍖呭惈鏂囦欢:    C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt.h
+?敞鎰? 鍖呭惈鏂囦欢:  C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\stddef.h
+[ 50%] Linking C static library spl06001.lib
+[ 50%] Built target spl06001
+[ 75%] Building C object CMakeFiles/test_spl06001.dir/tests/test_spl06001.c.obj
+test_spl06001.c
+?敞鎰? 鍖呭惈鏂囦欢:  C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\math.h
+?敞鎰? 鍖呭惈鏂囦欢:   C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_math.h
+?敞鎰? 鍖呭惈鏂囦欢:    C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt.h
+?敞鎰? 鍖呭惈鏂囦欢:     D:\wenjian\Microsoft Visual Studio\2026\Community\VC\Tools\MSVC\14.50.35717\include\vcruntime.h
+?敞鎰? 鍖呭惈鏂囦欢:      D:\wenjian\Microsoft Visual Studio\2026\Community\VC\Tools\MSVC\14.50.35717\include\sal.h
+?敞鎰? 鍖呭惈鏂囦欢:       D:\wenjian\Microsoft Visual Studio\2026\Community\VC\Tools\MSVC\14.50.35717\include\concurrencysal.h
+?敞鎰? 鍖呭惈鏂囦欢:      D:\wenjian\Microsoft Visual Studio\2026\Community\VC\Tools\MSVC\14.50.35717\include\vadefs.h
+?敞鎰? 鍖呭惈鏂囦欢:  D:\wenjian\Microsoft Visual Studio\2026\Community\VC\Tools\MSVC\14.50.35717\include\stdint.h
+?敞鎰? 鍖呭惈鏂囦欢:  C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\stdio.h
+?敞鎰? 鍖呭惈鏂囦欢:   C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wstdio.h
+?敞鎰? 鍖呭惈鏂囦欢:    C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_stdio_config.h
+?敞鎰? 鍖呭惈鏂囦欢:  C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\string.h
+?敞鎰? 鍖呭惈鏂囦欢:   C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_memory.h
+?敞鎰? 鍖呭惈鏂囦欢:    C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_memcpy_s.h
+?敞鎰? 鍖呭惈鏂囦欢:     C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\errno.h
+?敞鎰? 鍖呭惈鏂囦欢:     D:\wenjian\Microsoft Visual Studio\2026\Community\VC\Tools\MSVC\14.50.35717\include\vcruntime_string.h
+?敞鎰? 鍖呭惈鏂囦欢:   C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wstring.h
+?敞鎰? 鍖呭惈鏂囦欢:  D:\github\spl06001-driver\src\spl06001.h
+?敞鎰? 鍖呭惈鏂囦欢:   D:\wenjian\Microsoft Visual Studio\2026\Community\VC\Tools\MSVC\14.50.35717\include\stdbool.h
+[100%] Linking C executable test_spl06001.exe
+[100%] Built target test_spl06001
