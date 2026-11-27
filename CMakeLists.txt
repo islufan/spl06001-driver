@@ -1,0 +1,30 @@
+cmake_minimum_required(VERSION 3.16)
+project(spl06001 C)
+
+set(CMAKE_C_STANDARD 99)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+
+if(MSVC)
+    add_compile_options(/utf-8)
+endif()
+
+add_library(spl06001 STATIC src/spl06001.c)
+target_include_directories(spl06001 PUBLIC src)
+
+option(SPL06001_BUILD_HAL_PORT "Build STM32 HAL adapter" OFF)
+if(SPL06001_BUILD_HAL_PORT)
+    add_library(spl06001_hal STATIC port/spl06001_hal.c)
+    target_link_libraries(spl06001_hal PUBLIC spl06001)
+    target_include_directories(spl06001_hal PUBLIC port)
+endif()
+
+option(SPL06001_BUILD_TESTS "Build mock unit tests" OFF)
+if(SPL06001_BUILD_TESTS)
+    enable_testing()
+    add_executable(test_spl06001 tests/test_spl06001.c)
+    target_link_libraries(test_spl06001 PRIVATE spl06001)
+    if(NOT MSVC)
+        target_link_libraries(test_spl06001 PRIVATE m)
+    endif()
+    add_test(NAME spl06001_tests COMMAND test_spl06001)
+endif()

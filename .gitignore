@@ -1,0 +1,15 @@
+build/
+out/
+*.o
+*.obj
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.d
+*.crf
+*.dep
+*.uvguix.*
+*.uvoptx
